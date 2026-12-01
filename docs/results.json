@@ -1,0 +1,530 @@
+{
+  "results": {
+    "k": 50,
+    "overlap": {
+      "publisher_ids": 148355,
+      "advertiser_ids": 143492,
+      "matched_ids": 66919
+    },
+    "naive": {
+      "diff_pp": 2.006137741016187,
+      "ci_pp": [
+        1.6871518705617057,
+        2.325123611470668
+      ],
+      "relative_pct": 62.61038647895486,
+      "exposed_users": 47694,
+      "unexposed_users": 19225,
+      "exposed_rate_pct": 5.210298989390699,
+      "unexposed_rate_pct": 3.2041612483745125
+    },
+    "stratified_crm": {
+      "diff_pp": 1.9746444479596097,
+      "ci_pp": [
+        1.6487785597473215,
+        2.300510336171898
+      ],
+      "relative_pct": 61.02766604639596,
+      "strata": [
+        "pre_bucket",
+        "device_type"
+      ],
+      "used": [
+        {
+          "pre_bucket": "0",
+          "device_type": "ctv",
+          "exposed_users": 15780,
+          "unexposed_users": 7405,
+          "diff_pp": 2.1705566666581086
+        },
+        {
+          "pre_bucket": "0",
+          "device_type": "desktop",
+          "exposed_users": 4292,
+          "unexposed_users": 1941,
+          "diff_pp": 1.7527307193138881
+        },
+        {
+          "pre_bucket": "0",
+          "device_type": "mobile",
+          "exposed_users": 8686,
+          "unexposed_users": 4045,
+          "diff_pp": 1.860983120188007
+        },
+        {
+          "pre_bucket": "1",
+          "device_type": "ctv",
+          "exposed_users": 8390,
+          "unexposed_users": 2778,
+          "diff_pp": 1.9888344570098284
+        },
+        {
+          "pre_bucket": "1",
+          "device_type": "desktop",
+          "exposed_users": 2016,
+          "unexposed_users": 639,
+          "diff_pp": 2.46409009613235
+        },
+        {
+          "pre_bucket": "1",
+          "device_type": "mobile",
+          "exposed_users": 3987,
+          "unexposed_users": 1342,
+          "diff_pp": 0.8892163316172492
+        },
+        {
+          "pre_bucket": "2+",
+          "device_type": "ctv",
+          "exposed_users": 2775,
+          "unexposed_users": 687,
+          "diff_pp": 2.6701286439277707
+        },
+        {
+          "pre_bucket": "2+",
+          "device_type": "desktop",
+          "exposed_users": 580,
+          "unexposed_users": 126,
+          "diff_pp": 0.7909140667761362
+        },
+        {
+          "pre_bucket": "2+",
+          "device_type": "mobile",
+          "exposed_users": 1188,
+          "unexposed_users": 262,
+          "diff_pp": 2.6704706094019075
+        }
+      ],
+      "dropped": [],
+      "exposed_users_used": 47694,
+      "exposed_users_dropped_known": 0
+    },
+    "stratified_full": {
+      "diff_pp": 0.8124393242196373,
+      "ci_pp": [
+        0.07163675710991774,
+        1.5532418913293569
+      ],
+      "relative_pct": 18.66822936872594,
+      "strata": [
+        "pre_bucket",
+        "device_type",
+        "watch_bucket"
+      ],
+      "used": [
+        {
+          "pre_bucket": "0",
+          "device_type": "ctv",
+          "watch_bucket": "0-4",
+          "exposed_users": 2571,
+          "unexposed_users": 4357,
+          "diff_pp": 1.609100713480554
+        },
+        {
+          "pre_bucket": "0",
+          "device_type": "ctv",
+          "watch_bucket": "10-19",
+          "exposed_users": 5587,
+          "unexposed_users": 916,
+          "diff_pp": 1.3625478047526112
+        },
+        {
+          "pre_bucket": "0",
+          "device_type": "ctv",
+          "watch_bucket": "20+",
+          "exposed_users": 3632,
+          "unexposed_users": 107,
+          "diff_pp": -0.31804520564864686
+        },
+        {
+          "pre_bucket": "0",
+          "device_type": "ctv",
+          "watch_bucket": "5-9",
+          "exposed_users": 3990,
+          "unexposed_users": 2025,
+          "diff_pp": 0.5628887032395807
+        },
+        {
+          "pre_bucket": "0",
+          "device_type": "desktop",
+          "watch_bucket": "0-4",
+          "exposed_users": 727,
+          "unexposed_users": 1141,
+          "diff_pp": -0.0912590249389094
+        },
+        {
+          "pre_bucket": "0",
+          "device_type": "desktop",
+          "watch_bucket": "10-19",
+          "exposed_users": 1528,
+          "unexposed_users": 246,
+          "diff_pp": 3.6750308602562467
+        },
+        {
+          "pre_bucket": "0",
+          "device_type": "desktop",
+          "watch_bucket": "5-9",
+          "exposed_users": 1049,
+          "unexposed_users": 533,
+          "diff_pp": 1.6540366327620162
+        },
+        {
+          "pre_bucket": "0",
+          "device_type": "mobile",
+          "watch_bucket": "0-4",
+          "exposed_users": 1429,
+          "unexposed_users": 2331,
+          "diff_pp": 0.8640951258166094
+        },
+        {
+          "pre_bucket": "0",
+          "device_type": "mobile",
+          "watch_bucket": "10-19",
+          "exposed_users": 3134,
+          "unexposed_users": 505,
+          "diff_pp": -0.06855503674170899
+        },
+        {
+          "pre_bucket": "0",
+          "device_type": "mobile",
+          "watch_bucket": "20+",
+          "exposed_users": 1936,
+          "unexposed_users": 52,
+          "diff_pp": -1.6489192625556266
+        },
+        {
+          "pre_bucket": "0",
+          "device_type": "mobile",
+          "watch_bucket": "5-9",
+          "exposed_users": 2187,
+          "unexposed_users": 1157,
+          "diff_pp": 1.2122785739098683
+        },
+        {
+          "pre_bucket": "1",
+          "device_type": "ctv",
+          "watch_bucket": "0-4",
+          "exposed_users": 945,
+          "unexposed_users": 1401,
+          "diff_pp": 0.8116651371469361
+        },
+        {
+          "pre_bucket": "1",
+          "device_type": "ctv",
+          "watch_bucket": "10-19",
+          "exposed_users": 3164,
+          "unexposed_users": 492,
+          "diff_pp": -0.769839556802647
+        },
+        {
+          "pre_bucket": "1",
+          "device_type": "ctv",
+          "watch_bucket": "20+",
+          "exposed_users": 2378,
+          "unexposed_users": 55,
+          "diff_pp": 1.7784234268674974
+        },
+        {
+          "pre_bucket": "1",
+          "device_type": "ctv",
+          "watch_bucket": "5-9",
+          "exposed_users": 1903,
+          "unexposed_users": 830,
+          "diff_pp": 1.850597344712534
+        },
+        {
+          "pre_bucket": "1",
+          "device_type": "desktop",
+          "watch_bucket": "0-4",
+          "exposed_users": 219,
+          "unexposed_users": 314,
+          "diff_pp": 2.060611348631591
+        },
+        {
+          "pre_bucket": "1",
+          "device_type": "desktop",
+          "watch_bucket": "10-19",
+          "exposed_users": 793,
+          "unexposed_users": 126,
+          "diff_pp": 2.5741107708320823
+        },
+        {
+          "pre_bucket": "1",
+          "device_type": "desktop",
+          "watch_bucket": "5-9",
+          "exposed_users": 422,
+          "unexposed_users": 185,
+          "diff_pp": 1.1925195337517611
+        },
+        {
+          "pre_bucket": "1",
+          "device_type": "mobile",
+          "watch_bucket": "0-4",
+          "exposed_users": 433,
+          "unexposed_users": 632,
+          "diff_pp": -0.38040459555061834
+        },
+        {
+          "pre_bucket": "1",
+          "device_type": "mobile",
+          "watch_bucket": "10-19",
+          "exposed_users": 1504,
+          "unexposed_users": 253,
+          "diff_pp": 1.0304537044823814
+        },
+        {
+          "pre_bucket": "1",
+          "device_type": "mobile",
+          "watch_bucket": "5-9",
+          "exposed_users": 888,
+          "unexposed_users": 425,
+          "diff_pp": -0.917329093799682
+        },
+        {
+          "pre_bucket": "2+",
+          "device_type": "ctv",
+          "watch_bucket": "0-4",
+          "exposed_users": 222,
+          "unexposed_users": 276,
+          "diff_pp": -0.5581668625146884
+        },
+        {
+          "pre_bucket": "2+",
+          "device_type": "ctv",
+          "watch_bucket": "10-19",
+          "exposed_users": 1054,
+          "unexposed_users": 144,
+          "diff_pp": 2.190069576217584
+        },
+        {
+          "pre_bucket": "2+",
+          "device_type": "ctv",
+          "watch_bucket": "5-9",
+          "exposed_users": 526,
+          "unexposed_users": 242,
+          "diff_pp": 1.2899475222323473
+        },
+        {
+          "pre_bucket": "2+",
+          "device_type": "mobile",
+          "watch_bucket": "0-4",
+          "exposed_users": 89,
+          "unexposed_users": 88,
+          "diff_pp": 2.234422880490296
+        },
+        {
+          "pre_bucket": "2+",
+          "device_type": "mobile",
+          "watch_bucket": "10-19",
+          "exposed_users": 461,
+          "unexposed_users": 80,
+          "diff_pp": 3.3568329718004337
+        },
+        {
+          "pre_bucket": "2+",
+          "device_type": "mobile",
+          "watch_bucket": "5-9",
+          "exposed_users": 196,
+          "unexposed_users": 85,
+          "diff_pp": 0.2400960384153661
+        }
+      ],
+      "dropped": [
+        {
+          "pre_bucket": "0",
+          "device_type": "desktop",
+          "watch_bucket": "20+"
+        },
+        {
+          "pre_bucket": "1",
+          "device_type": "desktop",
+          "watch_bucket": "20+"
+        },
+        {
+          "pre_bucket": "1",
+          "device_type": "mobile",
+          "watch_bucket": "20+"
+        },
+        {
+          "pre_bucket": "2+",
+          "device_type": "ctv",
+          "watch_bucket": "20+"
+        },
+        {
+          "pre_bucket": "2+",
+          "device_type": "desktop",
+          "watch_bucket": "0-4"
+        },
+        {
+          "pre_bucket": "2+",
+          "device_type": "desktop",
+          "watch_bucket": "10-19"
+        },
+        {
+          "pre_bucket": "2+",
+          "device_type": "desktop",
+          "watch_bucket": "20+"
+        },
+        {
+          "pre_bucket": "2+",
+          "device_type": "desktop",
+          "watch_bucket": "5-9"
+        },
+        {
+          "pre_bucket": "2+",
+          "device_type": "mobile",
+          "watch_bucket": "20+"
+        }
+      ],
+      "exposed_users_used": 42967,
+      "exposed_users_dropped_known": 4697
+    },
+    "frequency": [
+      {
+        "freq_bucket": "1",
+        "suppressed": false,
+        "users": 16289,
+        "rate_pct": 4.334213272760759,
+        "diff_pp": 1.1300520243862466,
+        "ci_pp": [
+          0.7303559292842998,
+          1.5297481194881934
+        ],
+        "relative_pct": 35.268263261080506
+      },
+      {
+        "freq_bucket": "2",
+        "suppressed": false,
+        "users": 11426,
+        "rate_pct": 4.7698232102223,
+        "diff_pp": 1.5656619618477876,
+        "ci_pp": [
+          1.1023189312943007,
+          2.0290049924012745
+        ],
+        "relative_pct": 48.86339483201902
+      },
+      {
+        "freq_bucket": "3",
+        "suppressed": false,
+        "users": 7624,
+        "rate_pct": 5.75813221406086,
+        "diff_pp": 2.5539709656863483,
+        "ci_pp": [
+          1.974835278600906,
+          3.13310665277179
+        ],
+        "relative_pct": 79.70794125863644
+      },
+      {
+        "freq_bucket": "4",
+        "suppressed": false,
+        "users": 5247,
+        "rate_pct": 5.755669906613303,
+        "diff_pp": 2.5515086582387903,
+        "ci_pp": [
+          1.8739350429427548,
+          3.229082273534825
+        ],
+        "relative_pct": 79.63109408220899
+      },
+      {
+        "freq_bucket": "5+",
+        "suppressed": false,
+        "users": 7108,
+        "rate_pct": 6.9358469330332015,
+        "diff_pp": 3.7316856846586894,
+        "ci_pp": [
+          3.0907361397596906,
+          4.372635229557688
+        ],
+        "relative_pct": 116.46372936292744
+      }
+    ]
+  },
+  "k_sweep": [
+    {
+      "k": 10,
+      "diff_pp": 0.8383185682748042,
+      "ci_pp": [
+        0.0733871281405664,
+        1.603250008409042
+      ],
+      "strata_dropped": 2,
+      "exposed_used_pct": 98.63085503417621
+    },
+    {
+      "k": 25,
+      "diff_pp": 0.9852875555163012,
+      "ci_pp": [
+        0.26379648363269265,
+        1.7067786273999095
+      ],
+      "strata_dropped": 4,
+      "exposed_used_pct": 95.33903635677444
+    },
+    {
+      "k": 50,
+      "diff_pp": 0.8124393242196373,
+      "ci_pp": [
+        0.07163675710991774,
+        1.5532418913293569
+      ],
+      "strata_dropped": 9,
+      "exposed_used_pct": 90.0889000712878
+    },
+    {
+      "k": 100,
+      "diff_pp": 0.8462256250051148,
+      "ci_pp": [
+        0.2013880080186943,
+        1.4910632419915353
+      ],
+      "strata_dropped": 14,
+      "exposed_used_pct": 79.47959911099929
+    },
+    {
+      "k": 200,
+      "diff_pp": 0.8867140078778464,
+      "ci_pp": [
+        0.4026319141359008,
+        1.3707961016197918
+      ],
+      "strata_dropped": 18,
+      "exposed_used_pct": 67.10697362351658
+    },
+    {
+      "k": 400,
+      "diff_pp": 0.7215712418880651,
+      "ci_pp": [
+        0.19914110626148407,
+        1.2440013775146461
+      ],
+      "strata_dropped": 23,
+      "exposed_used_pct": 58.72227114521743
+    }
+  ],
+  "truth": {
+    "note": "Known only because the data is synthetic. Never given to the clean room.",
+    "seed": 42,
+    "rows": 5000000,
+    "target_campaign": "C2",
+    "confounding": true,
+    "clean_logs": false,
+    "people": 239270,
+    "publisher_accounts": 148355,
+    "crm_customers": 143492,
+    "matched_people": 66919,
+    "matched_truly_exposed": 48079,
+    "true_effect_pp": 0.8894777411631446,
+    "true_effect_realized_pp": 0.8985211838848561,
+    "base_rate_exposed_pct": 4.263972237049702,
+    "base_rate_unexposed_pct": 3.047435458514226,
+    "effect_by_impressions_pp": {
+      "1": 0.6,
+      "2": 0.9000000000000001,
+      "3": 1.05,
+      "4": 1.125,
+      "5": 1.1625
+    }
+  }
+}
